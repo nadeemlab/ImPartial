@@ -12,7 +12,7 @@ from monai.transforms import MapTransform, Randomizable, Transform
 from Impartial_dataloaders import compute_probability_map, random_crop, blind_spot_patch
 from Impartial_classes import ImPartialConfig
 
-from dataprocessing.utils import compute_entropy
+from impartial.dataprocessing.utils import compute_entropy
 
 logger = logging.getLogger(__name__)
 

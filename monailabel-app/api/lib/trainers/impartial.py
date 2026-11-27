@@ -23,8 +23,8 @@ from Impartial_dataloaders import sample_patches
 from Impartial_functions import compute_impartial_losses
 from lib.transforms import BlindSpotPatch, GetImpartialOutputs, DisplayInputs
 
-from general.losses import reclosses, seglosses
-from dataprocessing.utils import read_image, rois_to_labels, validation_mask, percentile_normalization
+from impartial.general.losses import reclosses, seglosses
+from impartial.dataprocessing.utils import read_image, rois_to_labels, validation_mask, percentile_normalization
 
 logger = logging.getLogger(__name__)
 

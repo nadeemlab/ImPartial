@@ -29,9 +29,9 @@ from monai.transforms import (
 from monailabel.interfaces.tasks.infer_v2 import InferType
 from monailabel.tasks.infer.basic_infer import BasicInferTask
 
-from general.evaluation import get_performance
-from dataprocessing.utils import read_image, read_label, percentile_normalization
-from general.outlines import dilate_masks, masks_to_outlines
+from impartial.general.evaluation import get_performance
+from impartial.dataprocessing.utils import read_image, read_label, percentile_normalization
+from impartial.general.outlines import dilate_masks, masks_to_outlines
 
 
 logger = logging.getLogger(__name__)

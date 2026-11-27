@@ -5,7 +5,7 @@ import sys
 import requests
 from PIL import Image
 
-from dataprocessing.utils import rois_to_mask
+from impartial.dataprocessing.utils import rois_to_mask
 
 sys.path.append("../../")
 from impartial.general.evaluation import get_performance
